@@ -2,7 +2,7 @@
 
 Green Control is an automated, smart plant monitoring and watering system. It combines hardware (ESP32 microcontrollers and various environmental sensors), a Python backend (FastAPI), and a web-based frontend to provide real-time metrics and intelligent irrigation.
 
-## 🚀 Features
+##  Features
 
 *   **Real-time Environment Monitoring**: Tracks crucial plant health metrics including:
     *   🌡️ Air Temperature & Humidity (DHT22)
@@ -14,13 +14,13 @@ Green Control is an automated, smart plant monitoring and watering system. It co
 *   **FastAPI Backend**: A lightweight, fast backend that reads serial data from the ESP32 and serves it via a RESTful JSON API.
 *   **Interactive Dashboard**: A frontend interface built with HTML/CSS/JS to visualize the sensor data and system status.
 
-## 🛠️ Architecture
+##  Architecture
 
 1.  **Hardware (ESP32)**: C++ code (`esp32Code/esp32_code.ino`) reads data from analog and digital sensors, makes local decisions about pump activation, and streams the data over a Serial connection.
 2.  **Backend (Python)**: A FastAPI application (`backend/main.py`) continuously reads the serial stream from the ESP32, parses the sensor values, and exposes the latest state at the `/api` endpoint.
 3.  **Frontend**: A simple web application (`frontend/`) that fetches the latest data from the backend and displays it in a user-friendly dashboard.
 
-## ⚙️ Hardware Components
+##  Hardware Components
 
 *   **ESP32** Microcontroller
 *   **DHT22** Temperature and Humidity Sensor
@@ -31,7 +31,7 @@ Green Control is an automated, smart plant monitoring and watering system. It co
 *   **L298N Motor Driver**
 *   **Water Pump** (DC)
 
-## 💻 Setup and Installation
+##   Setup and Installation
 
 ### 1. Hardware Setup (ESP32)
 
