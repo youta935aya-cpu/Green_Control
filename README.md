@@ -66,6 +66,6 @@ Green Control is an automated, smart plant monitoring and watering system. It co
 1.  Simply open `frontend/index.html` in your favorite web browser. 
 2.  The dashboard will automatically begin fetching and displaying data from the local FastAPI backend.
 
-## 📄 License
+##  License
 
 This project is open-source and available under the MIT License.
